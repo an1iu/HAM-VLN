@@ -379,7 +379,7 @@ h3:first-child {
   text-justify: inter-word;
   hyphens: auto;
   width: 50vw;
-  max-width: 50vw;
+  max-width: 100%;
   margin: 0 auto;
 }
 
