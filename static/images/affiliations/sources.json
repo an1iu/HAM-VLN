@@ -1,0 +1,40 @@
+[
+  {
+    "file": "casia.png",
+    "institution": "Institute of Automation, Chinese Academy of Sciences",
+    "source": "https://ia.cas.cn/images/ia_logo.png",
+    "display": "Official emblem shown by CSS cropping the header wordmark."
+  },
+  {
+    "file": "ucas.webp",
+    "institution": "University of Chinese Academy of Sciences",
+    "source": "User-provided download: ucas.webp",
+    "display": "Chinese Academy of Sciences emblem, selected by the user for this affiliation."
+  },
+  {
+    "file": "engineai.png",
+    "institution": "EngineAI",
+    "source": "https://cn-engineai-1304599088.cos.ap-guangzhou.myqcloud.com/uploads/upload/images/20251029/530008653037ca70edbeb91ae66d958d.png",
+    "page": "https://www.engineai.com.cn/"
+  },
+  {
+    "file": "nju.webp",
+    "institution": "Nanjing University",
+    "source": "User-provided download: nju.jpg"
+  },
+  {
+    "file": "xjtlu.jpg",
+    "institution": "Xi’an Jiaotong-Liverpool University",
+    "source": "User-provided download: xjlwp.jpg"
+  },
+  {
+    "file": "sustech.webp",
+    "institution": "Southern University of Science and Technology",
+    "source": "User-provided download: susth"
+  },
+  {
+    "file": "maicro.png",
+    "institution": "MAICRO",
+    "source": "https://www.maicro.com/static/home/images/logo.png"
+  }
+]
