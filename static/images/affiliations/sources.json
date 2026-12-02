@@ -9,7 +9,8 @@
     "institution": "University of Chinese Academy of Sciences",
     "source": "User-provided download: ucas.webp",
     "display": "Chinese Academy of Sciences emblem, selected by the user for this affiliation.",
-    "edit": "Baidu watermark removed using the built-in image editing tool."
+    "edit": "Baidu watermark removed using the built-in image editing tool.",
+    "edit_prompt": "Remove only the Baidu/Baidu Baike watermark in the lower-left corner outside the institutional emblem. Preserve the logo, lettering, colors, proportions and background; retain existing transparency."
   },
   {
     "file": "engineai.png",
@@ -21,7 +22,8 @@
     "file": "nju-clean.png",
     "institution": "Nanjing University",
     "source": "User-provided download: nju.jpg",
-    "edit": "Baidu watermark removed using the built-in image editing tool."
+    "edit": "Baidu watermark removed using the built-in image editing tool.",
+    "edit_prompt": "Remove only the Baidu/Baidu Baike watermark in the lower-left corner outside the institutional emblem. Preserve the logo, lettering, colors, proportions and background; retain existing transparency."
   },
   {
     "file": "xjtlu.jpg",
@@ -29,9 +31,11 @@
     "source": "User-provided download: xjlwp.jpg"
   },
   {
-    "file": "sustech.webp",
+    "file": "sustech-clean.png",
     "institution": "Southern University of Science and Technology",
-    "source": "User-provided download: susth"
+    "source": "User-provided download: susth",
+    "edit": "Baidu watermark removed using the built-in image editing tool; transparent exterior retained.",
+    "edit_prompt": "Remove only the Baidu/Baidu Baike watermark in the lower-left corner outside the institutional emblem. Preserve the logo, lettering, colors, proportions and background; retain existing transparency."
   },
   {
     "file": "maicro.png",
