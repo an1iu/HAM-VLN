@@ -210,6 +210,13 @@ h1 {
   white-space: nowrap;
 }
 
+.authors .author-row {
+  display: flex;
+  flex-basis: 100%;
+  justify-content: center;
+  column-gap: inherit;
+}
+
 .authors sup,
 .affiliations sup {
   font-size: 0.75em;
@@ -274,13 +281,6 @@ h1 {
   max-width: 160px;
   height: 76px;
   object-fit: contain;
-}
-
-.institution-logo .institution-logo-casia {
-  /* Show the official CASIA emblem without the white header wordmark. */
-  width: 73px;
-  object-fit: cover;
-  object-position: left;
 }
 
 .institution-logo .institution-logo-maicro {

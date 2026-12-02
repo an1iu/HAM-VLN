@@ -1,15 +1,15 @@
 [
   {
-    "file": "casia.png",
+    "file": "casia.jpg",
     "institution": "Institute of Automation, Chinese Academy of Sciences",
-    "source": "https://ia.cas.cn/images/ia_logo.png",
-    "display": "Official emblem shown by CSS cropping the header wordmark."
+    "source": "User-provided download: casia.jpg"
   },
   {
-    "file": "ucas.webp",
+    "file": "ucas-clean.png",
     "institution": "University of Chinese Academy of Sciences",
     "source": "User-provided download: ucas.webp",
-    "display": "Chinese Academy of Sciences emblem, selected by the user for this affiliation."
+    "display": "Chinese Academy of Sciences emblem, selected by the user for this affiliation.",
+    "edit": "Baidu watermark removed using the built-in image editing tool."
   },
   {
     "file": "engineai.png",
@@ -18,9 +18,10 @@
     "page": "https://www.engineai.com.cn/"
   },
   {
-    "file": "nju.webp",
+    "file": "nju-clean.png",
     "institution": "Nanjing University",
-    "source": "User-provided download: nju.jpg"
+    "source": "User-provided download: nju.jpg",
+    "edit": "Baidu watermark removed using the built-in image editing tool."
   },
   {
     "file": "xjtlu.jpg",
