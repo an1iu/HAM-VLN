@@ -31,11 +31,9 @@
     "source": "User-provided download: xjlwp.jpg"
   },
   {
-    "file": "sustech-clean.png",
+    "file": "sustech.png",
     "institution": "Southern University of Science and Technology",
-    "source": "User-provided download: susth",
-    "edit": "Baidu watermark removed using the built-in image editing tool; transparent exterior retained.",
-    "edit_prompt": "Remove only the Baidu/Baidu Baike watermark in the lower-left corner outside the institutional emblem. Preserve the logo, lettering, colors, proportions and background; retain existing transparency."
+    "source": "User-provided download: sustech.jpg (PNG format)"
   },
   {
     "file": "maicro.png",
