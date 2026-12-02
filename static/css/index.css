@@ -214,7 +214,7 @@ h1 {
   display: flex;
   flex-basis: 100%;
   justify-content: center;
-  column-gap: inherit;
+  column-gap: clamp(20px, 4vw, 40px);
 }
 
 .authors sup,
@@ -281,6 +281,14 @@ h1 {
   max-width: 160px;
   height: 76px;
   object-fit: contain;
+}
+
+.institution-logo .institution-logo-sustech {
+  /* Trim the supplied image's transparent margins within its display box. */
+  width: 76px;
+  flex: none;
+  clip-path: inset(10%);
+  transform: scale(1.3);
 }
 
 .institution-logo .institution-logo-maicro {
